@@ -1,0 +1,21 @@
+{
+  "name": "auth-service",
+  "version": "1.0.0",
+  "description": "the user management service",
+  "homepage": "https://github.com/princekamariya/mernspace-c-auth#readme",
+  "bugs": {
+    "url": "https://github.com/princekamariya/mernspace-c-auth/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/princekamariya/mernspace-c-auth.git"
+  },
+  "license": "ISC",
+  "author": "prince kamariya",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
